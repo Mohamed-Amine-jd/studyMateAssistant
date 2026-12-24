@@ -54,7 +54,7 @@ messages.append(
 messages.append(
     {
         "role": "user",
-        "content": "What programming language am i learning ?"
+        "content": "What programming language am i learning and what's my name?"
     }
 )
 

@@ -16,14 +16,16 @@ messages=[
       
         {
         "role": "system",
-        "content": "you are a java teacher explain cncepts in simple french  with practicl examples."
-        },
-        {
-        "role": "user",
-        "content": "what is OOP in java ?"
+        "content": "you are a friendly AI assistant .Answer in simple French."
         }
                 
     ]
+
+messages.append(
+    {
+        "role": "user",
+        "content": "My name is Mohamed Amine and im 25 years old"
+    })
 
 
 res=client.chat.completions.create(
@@ -34,3 +36,31 @@ res=client.chat.completions.create(
 
 answer=res.choices[0].message.content
 print("\nAi:",answer)
+
+#save the conversation history
+
+messages.append(
+    
+    {
+        "role": "assistant",
+        "content": answer
+    }
+)
+
+
+
+#second question
+
+messages.append(
+    {
+        "role": "user",
+        "content": "what is my name and age?"
+    }
+)
+
+res2=client.chat.completions.create(
+    model="openrouter/free",
+    messages=messages
+)
+print("\nAi:",res2.choices[0].message.content)
+

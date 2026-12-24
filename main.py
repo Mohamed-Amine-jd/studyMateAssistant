@@ -7,26 +7,38 @@ load_dotenv()
 api_key=os.getenv("OPENROUTER_API_KEY")
 client=OpenAI(api_key=api_key,base_url="https://openrouter.ai/api/v1")
 
+print("Ai assistant Started!")
+print("Type /exit to stop  the conversation.")
 
-question=input("Ask your programming question:: ")
-
-
-res=client.chat.completions.create(
-    model="openrouter/free",
+while True:
+    question=input("\nAsk your programming question: ")
+    if question=="/exit":
+        print("Goodbye!")
+        break
+    
     messages=[
-        {"role": "system",
-        "content": "You are a helpful assistant."
-        },  
         {
-        "role": "user",
-        "content": question
-        }   
+            "role": "system",
+            "content": "you are a java teacher explain cncepts in simple french  without  examples."
+        },
+        {
+            "role": "user",
+            "content": question
+        }
     ]
-)
+    
+    response=client.chat.completions.create(
+        model="openrouter/free",
+        messages=messages,
+        stream=True
+    )
+    
+    for chunk in response:
+        content =chunk.choices[0].delta.content
+        if content is not None:
+            print(content,end="",flush=True)
+        
+        
 
-print("\n AI Answer:")
-print(res.choices[0].message.content)
-
-
-
-
+    
+    

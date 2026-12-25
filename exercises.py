@@ -28,39 +28,20 @@ messages.append(
     })
 
 
-res=client.chat.completions.create(
+try:
+    res=client.chat.completions.create(
     model="openrouter/free",
     messages=messages
  
-)
+    )
 
-answer=res.choices[0].message.content
-print("\nAi:",answer)
 
-#save the conversation history
-
-messages.append(
+    answer=res.choices[0].message.content
+    print("\nAi:",answer)
     
-    {
-        "role": "assistant",
-        "content": answer
-    }
-)
+except Exception as e:
+    print("Error:",e)
 
 
 
-#second question
-
-messages.append(
-    {
-        "role": "user",
-        "content": "what is my name and age?"
-    }
-)
-
-res2=client.chat.completions.create(
-    model="openrouter/free",
-    messages=messages
-)
-print("\nAi:",res2.choices[0].message.content)
 

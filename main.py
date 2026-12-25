@@ -10,43 +10,56 @@ client=OpenAI(api_key=api_key,base_url="https://openrouter.ai/api/v1")
 print("Ai assistant Started!")
 print("Type /exit to stop  the conversation.")
 
+#system prompt
+system_message={
+    "role": "system",
+    "content": "you are a helpful assistant .answer in simple french."
+}
+
+memory=[]
 while True:
     question=input("\nAsk your programming question: ")
-    if question=="/exit":
+    if question.strip().lower()=="/exit":
         print("Goodbye!")
         break
     
-    messages=[
-        {
-            "role": "system",
-            "content": "you are a java teacher explain cncepts in simple french  without  examples."
-        },
-        {
+    memory.append({
             "role": "user",
             "content": question
-        }
-    ]
-
+        })
+    
+    
+    
+    #Send System promt +conversation history to the model
+    messages=[system_message]+memory
+    
     try:
-        response=client.chat.completions.create(
-                model="openrouter/free",
-                messages=messages,
-                stream=True
-              
-            )
+        res=client.chat.completions.create(
+            model="openrouter/free",
+            messages=messages,
+            stream=True
+        )
         
-        for chunk in response:
+        answer=""
+        for chunk in res:
             content= chunk.choices[0].delta.content
             if content is not None:
                 print(content,end="",flush=True)
-            
-       
+                answer+=content
                 
+                
+        
+        
+        #append the answer to the conversation history
+        memory.append({
+            "role": "assistant",
+            "content": answer
+        })
+        
     except Exception as e:
+        # Remove the last user message from memory if there's an error
+        memory.pop()  
         print("Error:",e)
-                
-                
-        
-            
-            
-        
+    
+    
+   

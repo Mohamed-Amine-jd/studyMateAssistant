@@ -6,7 +6,7 @@ import json
 
 load_dotenv()
 
-api_key=os.getenv("OPENROUTER_API_KEY")
+api_key=os.getenv("OPENROUTER_API_KEY")  
 client=OpenAI(api_key=api_key,base_url="https://openrouter.ai/api/v1")
 
 
@@ -74,6 +74,15 @@ def save_history(memory):
 #Intialize memory with the loaded history    
 memory=load_history()
 
+WINDOW_TURNS=3
+
+def build_context(memory):
+
+    recent_memory = memory[-(WINDOW_TURNS * 2):]
+
+    return [system_message] + recent_memory
+
+
 
 print("Ai assistant Started!")
 print("Type /exit to stop  the conversation.")
@@ -106,15 +115,14 @@ while True:
     
     
     
-    #Send System promt +conversation history to the model
-    messages=[system_message]+memory
+    messages = build_context(memory)
     
     try:
         res=client.chat.completions.create(
             model="openrouter/free",
             messages=messages,
             temperature=0.3, 
-            max_tokens=800,
+            max_tokens=600,
             stream=True
         )
         

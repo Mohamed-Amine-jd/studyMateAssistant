@@ -14,5 +14,101 @@
     {
         "role": "assistant",
         "content": "Bonjour Amine ! 👋  \nRavi d'avoir appris ton nom.  \n\nComment puis-je t'aider aujourd'hui ?  \nPar exemple :  \n- Un petit code en **Python** ?  \n- Une explication sur un concept technique ?  \n- Ou autre chose ?"
+    },
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Bonjour ! 😊 Comment allez-vous ?  \n\nDis-moi ce qui t'amène aujourd'hui — que ce soit pour coder en Python, comprendre un concept technique, ou autre chose, je suis là pour t'aider !"
+    },
+    {
+        "role": "user",
+        "content": "hwo r u"
+    },
+    {
+        "role": "assistant",
+        "content": "Ça va très bien, merci ! 😊 Et toi, comment ça va ?  \n\nY a-t-il quelque chose sur quoi tu veux qu'on travaille aujourd'hui ?"
+    },
+    {
+        "role": "user",
+        "content": "i love Tunisia"
+    },
+    {
+        "role": "assistant",
+        "content": "C'est super ! 🇹🇳\n\nLa Tunisie est un pays magnifique, avec une belle culture, une histoire riche et une cuisine délicieuse (couscous, brik, tajine, menthe...).\n\nQu'est-ce que tu aimes le plus en Tunisie ?"
+    },
+    {
+        "role": "user",
+        "content": "what is my name"
+    },
+    {
+        "role": "assistant",
+        "content": "Tu t'appelles **Amine**. 😊"
+    },
+    {
+        "role": "user",
+        "content": "what's my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Je ne sais pas ton nom. 😊\n\nPersonne ne m'a encore dit quel est ton nom. Si tu veux me le dire, je pourrai t'appeler par ce prénom à l'avenir !"
+    },
+    {
+        "role": "user",
+        "content": "whats going on"
+    },
+    {
+        "role": "assistant",
+        "content": ""
+    },
+    {
+        "role": "user",
+        "content": "whats is ai?"
+    },
+    {
+        "role": "assistant",
+        "content": "Je suis ici pour t'aider ! 😊"
+    },
+    {
+        "role": "user",
+        "content": "what is AI"
+    },
+    {
+        "role": "assistant",
+        "content": "L'**IA (Intelligence Artificielle)**, c'est quand un ordinateur est capable de faire des choses qui demandent normalement de l'intelligence humaine : comprendre du langage, reconnaître des images, prendre des décisions ou résoudre des problèmes.\n\nAu lieu de suivre des règles écrites à la main, l'IA **apprend à partir d'exemples** (des données).\n\n---\n\n### Exemples concrets dans la vie de tous les jours\n\n- **Siri ou Alexa** : ils comprennent ta voix et te répondent.\n- **Netflix ou YouTube** : ils te suggèrent des vidéos selon ce que tu aimes.\n- **Filtre anti-spam** : il reconnaît les emails indésirables.\n-"
+    },
+    {
+        "role": "user",
+        "content": "what is my name"
+    },
+    {
+        "role": "assistant",
+        "content": "Je ne connais pas ton nom ! 😊\n\nJe n'ai pas accès à des informations personnelles comme ton nom, ton âge ou où tu habites. Je ne peux pas voir ton écran ni connaître qui tu es.\n\nSi tu veux me dire ton nom, je serai ravi de t'appeler ainsi !"
+    },
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Bonjour ! 😊\n\nComment puis-je t'aider aujourd'hui ? Tu as une question sur la programmation, l'IA, ou autre chose ?"
+    },
+    {
+        "role": "user",
+        "content": "what is my name"
+    },
+    {
+        "role": "assistant",
+        "content": "Je ne connais pas ton nom, car je n'ai pas accès à des informations personnelles. Si tu veux, tu peux me dire ton prénom ! 😊"
+    },
+    {
+        "role": "user",
+        "content": "what is python"
+    },
+    {
+        "role": "assistant",
+        "content": "Python est un **langage de programmation** très populaire.  \n\n- **Facile à lire** : le code ressemble à du texte normal.  \n- **Polyvalent** : on l’utilise pour le développement web, l’analyse de données, l’intelligence artificielle, l’automatisation, etc.  \n- **Interprété** : on écrit le code dans un fichier *.py* puis on l’exécute directement, sans devoir le compiler au préalable.  \n\n**Exemple simple** :\n\n```python\n# Affiche \"Bonjour le monde !\" dans la console\nprint(\"Bonjour le monde !\")\n```\n\nCe petit programme montre comment on peut faire une action (afficher du texte) avec une seule ligne de code.  \n\nEn résumé, Python c’est un outil pratique pour commencer à programmer et pour résoudre de nombreux problèmes, tout en restant lisible et accessible. 🚀"
     }
 ]

@@ -150,5 +150,8 @@ while True:
         # Remove the last user message from memory if there's an error
         memory.pop()  
         print("Error:",e)
-    
+        
+        
+        
+
     

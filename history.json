@@ -1,0 +1,18 @@
+[
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Bonjour ! 👋\n\nJe suis Particle-1, ton assistant de programmation. Je peux t'aider avec :\n\n- Des explications simples sur des concepts techniques\n- Des exemples pratiques en Python\n- Du débogage ou des conseils de code\n\nDis-moi ce sur quoi tu travailles ou ce que tu veux apprendre, et on s'y met ! 😊"
+    },
+    {
+        "role": "user",
+        "content": "my name is Amine"
+    },
+    {
+        "role": "assistant",
+        "content": "Bonjour Amine ! 👋  \nRavi d'avoir appris ton nom.  \n\nComment puis-je t'aider aujourd'hui ?  \nPar exemple :  \n- Un petit code en **Python** ?  \n- Une explication sur un concept technique ?  \n- Ou autre chose ?"
+    }
+]

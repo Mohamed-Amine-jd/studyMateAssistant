@@ -74,6 +74,11 @@ def save_history(memory):
 #Intialize memory with the loaded history    
 memory=load_history()
 
+WINDOW_SIZE=2
+
+recent_memory=memory[ -WINDOW_SIZE : ]  # Initialize recent_memory with the last WINDOW_SIZE messages from memory
+
+
 
 print("Ai assistant Started!")
 print("Type /exit to stop  the conversation.")
@@ -107,7 +112,7 @@ while True:
     
     
     #Send System promt +conversation history to the model
-    messages=[system_message]+memory
+    messages=[system_message]+recent_memory
     
     try:
         res=client.chat.completions.create(

@@ -14,5 +14,45 @@
     {
         "role": "assistant",
         "content": "Bonjour Amine ! 👋  \nRavi d'avoir appris ton nom.  \n\nComment puis-je t'aider aujourd'hui ?  \nPar exemple :  \n- Un petit code en **Python** ?  \n- Une explication sur un concept technique ?  \n- Ou autre chose ?"
+    },
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Bonjour ! 😊 Comment allez-vous ?  \n\nDis-moi ce qui t'amène aujourd'hui — que ce soit pour coder en Python, comprendre un concept technique, ou autre chose, je suis là pour t'aider !"
+    },
+    {
+        "role": "user",
+        "content": "hwo r u"
+    },
+    {
+        "role": "assistant",
+        "content": "Ça va très bien, merci ! 😊 Et toi, comment ça va ?  \n\nY a-t-il quelque chose sur quoi tu veux qu'on travaille aujourd'hui ?"
+    },
+    {
+        "role": "user",
+        "content": "i love Tunisia"
+    },
+    {
+        "role": "assistant",
+        "content": "C'est super ! 🇹🇳\n\nLa Tunisie est un pays magnifique, avec une belle culture, une histoire riche et une cuisine délicieuse (couscous, brik, tajine, menthe...).\n\nQu'est-ce que tu aimes le plus en Tunisie ?"
+    },
+    {
+        "role": "user",
+        "content": "what is my name"
+    },
+    {
+        "role": "assistant",
+        "content": "Tu t'appelles **Amine**. 😊"
+    },
+    {
+        "role": "user",
+        "content": "what's my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Je ne sais pas ton nom. 😊\n\nPersonne ne m'a encore dit quel est ton nom. Si tu veux me le dire, je pourrai t'appeler par ce prénom à l'avenir !"
     }
 ]
